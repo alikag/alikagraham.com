@@ -456,15 +456,15 @@
             .about-grid { grid-template-columns: 1fr; gap: 2rem; }
         }
 
-        /* Ventures */
-        .ventures-grid {
+        /* Work */
+        .work-grid {
             display: grid;
             grid-template-columns: 1fr;
             gap: clamp(1rem, 2vw, 1.25rem);
         }
-        @media (min-width: 640px) { .ventures-grid { grid-template-columns: repeat(2, 1fr); } }
-        @media (min-width: 1080px) { .ventures-grid { grid-template-columns: repeat(4, 1fr); } }
-        .venture {
+        @media (min-width: 640px) { .work-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 1080px) { .work-grid { grid-template-columns: repeat(3, 1fr); } }
+        .work-card {
             position: relative;
             padding: clamp(1.5rem, 3vw, 2rem);
             border: 1px solid var(--border);
@@ -477,7 +477,7 @@
             min-height: 220px;
             overflow: hidden;
         }
-        .venture::before {
+        .work-card::before {
             content: '';
             position: absolute;
             inset: 0;
@@ -486,32 +486,32 @@
             transition: opacity 0.4s var(--ease);
             pointer-events: none;
         }
-        .venture:hover, .venture:focus-within {
+        .work-card:hover, .work-card:focus-within {
             border-color: var(--border-strong);
             transform: translateY(-2px);
         }
-        .venture:hover::before, .venture:focus-within::before { opacity: 1; }
-        .venture h3 {
+        .work-card:hover::before, .work-card:focus-within::before { opacity: 1; }
+        .work-card h3 {
             font-family: var(--serif);
             font-weight: 400;
             font-size: 1.65rem;
             letter-spacing: -0.01em;
             line-height: 1.1;
         }
-        .venture .meta {
+        .work-card .meta {
             font-size: 0.75rem;
             letter-spacing: 0.16em;
             text-transform: uppercase;
             color: var(--text-faint);
             font-weight: 500;
         }
-        .venture p.body {
+        .work-card p.body {
             color: var(--text-muted);
             font-size: 0.96rem;
             line-height: 1.55;
             flex-grow: 1;
         }
-        .venture .v-link {
+        .work-card .v-link {
             font-size: 0.9rem;
             color: var(--text);
             text-decoration: none;
@@ -524,12 +524,12 @@
             border-bottom: 1px solid var(--border-strong);
             padding-bottom: 2px;
         }
-        .venture .v-link:hover, .venture .v-link:focus-visible {
+        .work-card .v-link:hover, .work-card .v-link:focus-visible {
             gap: 0.65rem;
             color: var(--accent);
             border-color: var(--accent);
         }
-        .venture .v-tag {
+        .work-card .v-tag {
             font-size: 0.72rem;
             color: var(--accent);
             letter-spacing: 0.14em;
@@ -662,7 +662,7 @@
             html, body { cursor: auto; }
             .nav-links a::after { display: none; }
             .btn:hover { transform: none; }
-            .venture:hover { transform: none; }
+            .work-card:hover { transform: none; }
             .connect-list a:hover { transform: none; }
         }
 
@@ -671,8 +671,8 @@
             h1.display { font-size: clamp(2.6rem, 14vw, 4rem); line-height: 0.98; }
             .lede { font-size: 1.05rem; }
             .section-header h2 { font-size: 2rem; }
-            .venture { padding: 1.35rem; min-height: auto; }
-            .venture h3 { font-size: 1.45rem; }
+            .work-card { padding: 1.35rem; min-height: auto; }
+            .work-card h3 { font-size: 1.45rem; }
             .cta-row .btn { flex: 1 1 auto; justify-content: center; }
             .typewriter { font-size: 0.86rem; }
             .status { font-size: 0.72rem; padding: 0.35rem 0.75rem; }
@@ -681,7 +681,7 @@
 
         /* Tablet refinement */
         @media (min-width: 720px) and (max-width: 1080px) {
-            .venture { padding: 1.5rem; }
+            .work-card { padding: 1.5rem; }
         }
 
 /* Inline-style replacements (CSP hardening) */

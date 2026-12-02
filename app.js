@@ -61,11 +61,10 @@
 
         // Typewriter
         const phrases = [
-            'Investor & Holdco Operator',
-            'Founder, IMPAKT Labs',
-            'Franchise Owner, Pink’s Windows',
-            'Builder of operator-led businesses',
-            'AI infrastructure, applied'
+            'Operator and data leader',
+            'Built and sold impakt Advisors',
+            'Data and AI systems for operations',
+            'Small teams doing real work'
         ];
         const tw = document.getElementById('tw-text');
         if (tw && !reduceMotion) {
