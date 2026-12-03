@@ -16,7 +16,7 @@ Since the sale, Alika has run businesses hands-on and built the systems they run
 
 ## Work
 
-- Titan: An operating platform for home-services businesses, built by Kopernik Systems. Alika contributed the lead-intake pipeline, customer-value dashboards, and a schedule-optimization engine.
+- Titan: An AI operations platform for home-services businesses, developed by Kopernik Systems. Alika built core parts of it: the marketing analytics (ad-spend response curves, customer lifetime value and repeat rate, a spend decision calculator), the web-to-CRM lead pipeline, and a drive-time schedule-optimization engine.
 - [Pink's Windows](https://www.pinkswindows.com/): Launched two territories in 2025, Hudson Valley and Palm Beach. Newcomers of the Year, 2025.
 - [East Bench Overlook (eastbenchoverlook.com)](https://eastbenchoverlook.com/): Premium residential subdivision above Red Lodge, Montana. Phased buildout; Phase 1 infrastructure complete.
 
